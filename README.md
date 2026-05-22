@@ -13,3 +13,11 @@ Este repositório foi criado como exercicio da aula 03 do curso Pontapé Inicial
 - Aprender a desenvolver com uma base sólida que me permita escalar o conhecimento de forma eficiente.
 - Aplicar o conhecimento de forma prática unindo teoria e prática sempre que possível.
 - Iniciar uma nova profissão como desenvolvedor de sistemas com quem já pratica e tem experiencia e sucesso há anos no mercado.
+
+## Status atual
+
+✅ Aula 0 — Aquecimento
+✅ Aula 1 — Configurando ambiente
+✅ Aula 2 — Ambientes virtuais
+✅ Aula 3 — Git e GitHub
+
